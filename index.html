@@ -606,7 +606,7 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,.navlinks a:focus-visibl
 </div>
 <div>
 <div class="case-label">Approach</div>
-<div class="case-text">Built an autonomous controller that watches a live model, detects data drift and accuracy loss, retrains a candidate, and promotes it only when it beats the current model on held-out data, with rollback and an append-only decision ledger. It runs on the real ELEC2 concept-drift benchmark and shares the same from-scratch agent runtime as the job-fit agent.</div>
+<div class="case-text">Built an autonomous controller that watches a live model, detects data drift and accuracy loss, and heals two ways: it retrains a candidate and promotes it only when it beats the current model on held-out data, and it reverts to the last known-good version when a served model regresses instead of shipping a fix blind. Every decision lands in an append-only ledger. It runs on the real ELEC2 concept-drift benchmark and shares the same from-scratch agent runtime as the job-fit agent.</div>
 </div>
 <div>
 <div class="case-label">Outcome</div>
